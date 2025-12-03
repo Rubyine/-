@@ -1,0 +1,16 @@
+{
+    "servers": [
+        {
+            "name": "服务器1",
+            "url": "ws://localhost:5000"
+        },
+        {
+            "name": "服务器2",
+            "url": "ws://localhost:5001"
+        },
+        {
+            "name": "服务器3",
+            "url": "ws://localhost:5002"
+        }
+    ]
+}
